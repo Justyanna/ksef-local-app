@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build outputs (electron-vite / electron-builder)
+out/
+dist/
+*.tsbuildinfo
+
+# local data, editors, OS
+invoices-test.db
+*.log
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.*
